@@ -1,0 +1,4 @@
+- [Smart Routing Address](https://docs.zerodev.app/smart-routing-address) Smart Routing Address enables users to easily deposit funds from any source—CEX, fiat onramp, or any chain—to any destination chain, simply by sending funds to a unique deposit address.
+- [OpenZeppelin](https://docs.openzeppelin.com/contracts) OpenZeppelin Contracts is a library of modular, reusable, secure smart contracts for the Ethereum network, written in Solidity.
+- [dynamic](https://www.dynamic.xyz/docs/overview/authentication/overview) web3 authentication platform
+- [torus-node](https://docs.tor.us/) open source decentralized key management system that allows you to store and manage your private keys in a secure and decentralized manner. web3 authentication
